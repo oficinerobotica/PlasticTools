@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+<!-- Copyright (c) 2026 OficineRobotica -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<path d="M6 14 H14 V44 H50 V14 H58 V54 Q58 56 56 56 H8 Q6 56 6 54 Z" fill="#6b7785" stroke="#48525e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M25 44 L26 22 H38 L39 44 Z" fill="#f08a24" stroke="#b35f0e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M30 22 V36 H34 V22 Z" fill="#f6f1e8" stroke="#b35f0e" stroke-width="1.5"/>
+<path d="M50 14 V8 H54 L58 11 V14 Z" fill="#f08a24" stroke="#b35f0e" stroke-width="2" stroke-linejoin="round"/>
+</svg>

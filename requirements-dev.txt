@@ -1,0 +1,3 @@
+# Tools to check PlasticTools from a terminal (not needed to use it).
+ruff
+mypy

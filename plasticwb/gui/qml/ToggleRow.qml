@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: LGPL-2.1-or-later
+// Copyright (c) 2026 OficineRobotica
+import QtQuick
+
+Item {
+    id: row
+    property var p
+    property var th
+    property bool value: bridge.values[p.name] === true
+    implicitHeight: Math.round(34 * th.s)
+    width: parent ? parent.width : 0
+
+    Text {
+        anchors.left: parent.left
+        anchors.right: sw.left
+        anchors.verticalCenter: parent.verticalCenter
+        text: p.label
+        color: th.text
+        font.pixelSize: Math.round(12 * th.s); font.family: th.family
+        elide: Text.ElideRight
+    }
+    Rectangle {
+        id: sw
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        width: Math.round(38 * th.s); height: Math.round(20 * th.s); radius: Math.round(6 * th.s)
+        color: row.value ? th.accent : th.line
+        Behavior on color { ColorAnimation { duration: 120 } }
+        Rectangle {
+            x: row.value ? parent.width - width - 2 : 2
+            anchors.verticalCenter: parent.verticalCenter
+            width: Math.round(16 * th.s); height: Math.round(16 * th.s); radius: Math.round(8 * th.s)
+            color: "white"
+            Behavior on x { NumberAnimation { duration: 120; easing.type: Easing.OutCubic } }
+        }
+        MouseArea { anchors.fill: parent; anchors.margins: -4; onClicked: bridge.setValue(p.name, !row.value) }
+    }
+}
